@@ -28,4 +28,4 @@ npm run dev
 
 ## Logo pack v2
 
-The attached `jil-logo-pack(1).zip` is installed in `public/logo/`. The clean light SVG is used for the header and login screen, the dark SVG is used on the footer, and the supplied monogram SVG is used for the favicon and social preview artwork. The archive README is retained alongside the assets as the source usage guidance.
+The attached `jil-logo-pack(1).zip` is installed in `public/logo/`. The transparent `jil-logo-modern-standard.png` is the only active logo used across the header, footer, login screen, favicon and social preview artwork. Other supplied logo files remain archived in `public/logo/` but are not referenced by the application. The archive README is retained alongside the assets as the source usage guidance.
