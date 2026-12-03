@@ -1,4 +1,5 @@
 import { ImageResponse } from 'next/og';
 export const size = { width: 64, height: 64 };
 export const contentType = 'image/png';
-export default function Icon(){return new ImageResponse(<div style={{width:'100%',height:'100%',display:'flex',alignItems:'center',justifyContent:'center',background:'#0B3D2E',color:'#C9A227',fontSize:38,fontWeight:700,fontFamily:'Arial'}}>J</div>,{...size});}
+const monogram = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkpJTCBtb25vZ3JhbSI+CiAgPHRpdGxlPkpJTDwvdGl0bGU+CiAgPHJlY3Qgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiIHJ4PSIyNCIgZmlsbD0iIzBCM0QyRSIvPgogIDxwYXRoIGQ9Ik0zNSA3OCBMMTAwIDQyIEwxNjUgNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0M5QTIyNyIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8dGV4dCB4PSIxMDAiIHk9IjE0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlBsYXlmYWlyIERpc3BsYXksIEdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjcyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjRkFGNkVGIiBsZXR0ZXItc3BhY2luZz0iNCI+SklMPC90ZXh0Pgo8L3N2Zz4K';
+export default function Icon() { return new ImageResponse(<div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#0B3D2E' }}><img src={monogram} width="64" height="64" alt="JIL" /></div>, { ...size }); }
