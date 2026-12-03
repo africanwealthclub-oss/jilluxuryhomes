@@ -19,3 +19,5 @@
 @media(max-width:520px){.property-hero{padding-top:25px}.property-hero-image{height:350px;min-height:0}.property-heading h1{font-size:40px}.property-content{padding-top:35px}.property-description{font-size:21px}.booking-panel{padding:20px}.booking-fields{grid-template-columns:1fr}.booking-full{grid-column:auto}.property-contact h2{font-size:44px}.property-stats{gap:14px}}
 /* Footer contrast variation: same modern standard logo, rendered white on deep green. */
 .footer-top>a{background:transparent;padding:0}.footer-top>a img{filter:brightness(0) invert(1)}
+/* Final footer treatment for PR 3: original modern standard logo on white. */
+.footer-top>a{background:#fff;padding:3px 7px}.footer-top>a img{filter:none}
