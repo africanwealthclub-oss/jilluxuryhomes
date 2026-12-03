@@ -16,3 +16,12 @@ npm run dev
 - Testimonial cards and admin enquiries are explicitly marked as sample content and must be replaced with owner-approved text.
 - Unsplash images are temporary visual assets; replace them with licensed JIL property photography before launch.
 - Set `NEXT_PUBLIC_SITE_URL` in Vercel to the final public domain so canonical and social preview URLs are exact.
+
+## Demo admin flow
+
+- Open `/admin/login` to preview the protected host dashboard.
+- Demo email: `demo@jilluxuryhomes.com`
+- Demo password: `demo123`
+- The dashboard includes mobile-friendly tabs for Overview, Homes, Enquiries and Bookings, plus demo add/edit/delete actions and search filters.
+- Authentication is a browser-only demo using `localStorage` (`jil-demo-auth`). CRUD changes live only in React state for the current browser session and are not persisted to a database.
+- Before launch, replace the demo login and state handlers with real authentication, authorization, a database, enquiry delivery and booking availability logic.
